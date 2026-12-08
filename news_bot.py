@@ -15,7 +15,7 @@ import requests
 
 
 # ================================================
-# SAHM MARKET NEWS — LIVE DISCORD AUTOMATION
+# MARKET NEWS — LIVE DISCORD AUTOMATION
 # ================================================
 
 STATE_FILE = Path("seen_news.json")
@@ -111,7 +111,7 @@ def fetch_news(query):
     response = requests.get(
         url,
         headers={
-            "User-Agent": "SahmMarketNews/1.0"
+            "User-Agent": "MarketNews/1.0"
         },
         timeout=30,
     )
@@ -224,7 +224,7 @@ def create_embed(market, article):
         ],
         "footer": {
             "text": (
-                "ديوانية سهم | أخبار الأسواق"
+                "الديوانية | أخبار الأسواق"
             ),
         },
         "timestamp": (
@@ -460,7 +460,7 @@ def main():
         "================================="
     )
     print(
-        "SAHM MARKET NEWS — LIVE"
+        "MARKET NEWS — LIVE"
     )
     print(
         "================================="
